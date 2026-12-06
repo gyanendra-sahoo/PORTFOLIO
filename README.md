@@ -1,30 +1,26 @@
-# Gyanendra Sahoo | Portfolio
+# Gyanendra Sahoo — Portfolio
 
-Welcome to my personal portfolio! This website showcases my skills, projects, and ways to get in touch with me. It is built using modern web technologies and designed to be responsive, clean, and user-friendly.
+Personal portfolio of Gyanendra Sahoo, Software Engineer (Java Backend / Full-Stack).
 
----
+Built with plain HTML, CSS and vanilla JavaScript. No framework, no build step.
 
-## 🚀 Live Demo
+## Run locally
 
-Check out my portfolio live [here](https://gyanendra-sahoo.vercel.app)
+```bash
+python -m http.server 8080
+```
 
----
+Open <http://localhost:8080>.
 
-## 💻 Technologies Used
+## Structure
 
-- **Frontend:** React, Tailwind CSS
-- **Icons & UI:** Lucide React, CSS Animations
-- **Email Integration:** EmailJS
-- **Hosting:** Vercel
+```
+index.html      Page content
+css/            Styles
+js/             Site logic and configuration (js/config.js holds contact links)
+assets/img/     Images
+```
 
----
+## Deployment
 
-## ✨ Features
-
-- **Responsive Design:** Works perfectly on desktop, tablet, and mobile screens.
-- **Smooth Navigation:** Sticky navbar with blur effect for a professional look.
-- **Projects Showcase:** Highlights featured projects with demo links and GitHub repos.
-- **Contact Form:** Sends messages directly to my email using EmailJS (no backend required).
-- **Social Links:** Quick access to LinkedIn, Twitter, Facebook, and Instagram.
-
----
+Deployed with GitHub Pages through the workflow in `.github/workflows/deploy-pages.yml`. Every push to `main` publishes the site.

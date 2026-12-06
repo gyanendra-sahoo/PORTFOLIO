@@ -1,13 +1,490 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml+png" href="/images/logo.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gyanendra</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyanendra Sahoo — Software Engineer · Java Backend</title>
+<meta name="description" content="Software Engineer — Java Backend &amp; Full-Stack. Java, Spring Boot and Node.js — REST APIs and backend systems. A Computer Science graduate and Digital Engineer at Tata Consultancy Services, Gyanendra builds scalable web applications that solve real-world problems.">
+<meta name="theme-color" content="#050608">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gyanendra Sahoo — Software Engineer · Java Backend">
+<meta property="og:description" content="Java, Spring Boot and Node.js — REST APIs and backend systems. Digital Engineer at Tata Consultancy Services, Bengaluru, India.">
+<!-- Replace with an absolute URL after deploy, e.g. https://your-domain.com/assets/img/hero.webp -->
+<meta property="og:image" content="assets/img/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='30' text-anchor='middle' fill='%23fff'%3EGS%3C/text%3E%3C/svg%3E">
+
+<script>
+  /* Set theme and the "js" flag before first paint to avoid a flash. */
+  (function () {
+    var r = document.documentElement;
+    r.classList.add('js');
+    var t = 'dark';
+    try { t = localStorage.getItem('gs-theme') === 'light' ? 'light' : 'dark'; } catch (e) {}
+    r.setAttribute('data-theme', t);
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header on-dark" id="site-header">
+  <div class="site-header__left">
+    <span class="label clock-label">GMT+5:30 // BENGALURU</span>
+    <time class="clock" aria-label="Current time in Bengaluru">--:--:--</time>
+  </div>
+
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="menu-btn__label">MENU</span>
+  </button>
+
+  <div class="site-header__right">
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <a class="pill pill--light" id="header-resume" data-link="resume"><span class="lnk__text">Résumé</span></a>
+  </div>
+</header>
+
+<!-- ============ MENU OVERLAY ============ -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <nav class="menu__inner" aria-label="Primary">
+    <ol class="menu__list">
+      <li><a href="#home"><span class="menu__num">01</span><span class="menu__label">Home</span></a></li>
+        <li><a href="#about"><span class="menu__num">02</span><span class="menu__label">About</span></a></li>
+        <li><a href="#skills"><span class="menu__num">03</span><span class="menu__label">Skills</span></a></li>
+        <li><a href="#experience"><span class="menu__num">04</span><span class="menu__label">Experience</span></a></li>
+        <li><a href="#featured"><span class="menu__num">05</span><span class="menu__label">Projects</span></a></li>
+        <li><a href="#education"><span class="menu__num">06</span><span class="menu__label">Education</span></a></li>
+        <li><a href="#achievements"><span class="menu__num">07</span><span class="menu__label">Achievements</span></a></li>
+        <li><a href="#contact"><span class="menu__num">08</span><span class="menu__label">Contact</span></a></li>
+    </ol>
+    <div class="menu__foot">
+      <span class="label">// NAVIGATION</span>
+      <span class="menu__clock"><span class="label clock-label">GMT+5:30 // BENGALURU</span> <time class="clock">--:--:--</time></span>
+    </div>
+  </nav>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero on-dark" aria-label="Introduction">
+  <div class="hero__media" id="hero-media">
+    <img class="hero__img" src="assets/img/hero.webp" width="2000" height="1116" alt="Portrait of Gyanendra Sahoo wearing over-ear headphones, lit by blue light streaks" fetchpriority="high">
+  </div>
+
+  <div class="hero__head">
+    <h1 class="display hero__title" id="hero-title" aria-label="Gyanendra Sahoo" data-split data-reveal="smear" data-intro><span class="line"><span class="w-bold">Gyanendra</span></span><span class="line"><span class="w-thin">Sahoo</span><sup class="mark">SWE</sup></span></h1>
+    <div class="hero__sub fade-up">
+      <span class="label label--on-photo">Software Engineer — Java Backend &amp; Full-Stack</span>
+      <span class="label label--on-photo">[ TCS // DIGITAL ENGINEER ]</span>
+    </div>
+  </div>
+
+  <div class="hero__bottom fade-up">
+    <ul class="bullets">
+      <li>Java, Spring Boot and Node.js — REST APIs and backend systems.</li>
+        <li>Digital Engineer at Tata Consultancy Services // Bengaluru, India</li>
+      </ul>
+    <a class="pill pill--light" href="#featured">See projects</a>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section statement">
+  <p class="label" data-reveal="up">// About Me</p>
+  <p class="statement__text">A Computer Science graduate and Digital Engineer at Tata Consultancy Services, Gyanendra builds scalable web applications that solve real-world problems — and is now going deep on Java, Spring Boot, backend engineering and system design.</p>
+
+  <dl class="facts" data-reveal="rows">
+    <div class="fact"><dt class="label">Location</dt><dd>Bengaluru, Karnataka, India</dd></div>
+    <div class="fact"><dt class="label">Currently</dt><dd>Digital Engineer, TCS (full-time)</dd></div>
+    <div class="fact"><dt class="label">Focus</dt><dd>Java · Spring Boot · System Design</dd></div>
+    <div class="fact"><dt class="label">Off-screen</dt><dd>Gym &amp; fitness, public speaking, side projects</dd></div>
+  </dl>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section skills">
+  <div class="sec-head" data-reveal="up">
+    <h2 class="h-xl">THE <span class="w-thin">STACK</span></h2>
+    <p class="label">// SKILLS &amp; LEVELS</p>
+  </div>
+
+  <div class="desk" data-reveal="meters">
+    <div class="desk__group">
+      <h3 class="label">Languages</h3>
+      <ul class="strips">
+        <li class="strip" style="--i:0;--lvl:68%"><div class="strip__track" role="meter" aria-label="Java" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Java</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip" style="--i:1;--lvl:68%"><div class="strip__track" role="meter" aria-label="JavaScript" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">JavaScript</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip" style="--i:2;--lvl:45%"><div class="strip__track" role="meter" aria-label="Python" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2" aria-valuetext="Beginner–Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Python</span><span class="strip__lvl">Beginner–<wbr>Intermediate</span></li>
+      </ul>
+    </div>
+    <div class="desk__group">
+      <h3 class="label">Frameworks</h3>
+      <ul class="strips">
+        <li class="strip" style="--i:0;--lvl:68%"><div class="strip__track" role="meter" aria-label="React.js" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">React.js</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip" style="--i:1;--lvl:68%"><div class="strip__track" role="meter" aria-label="Node.js" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Node.js</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip" style="--i:2;--lvl:68%"><div class="strip__track" role="meter" aria-label="Express.js" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Express.js</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip is-learning" style="--i:3;--lvl:22%"><div class="strip__track" role="meter" aria-label="Spring Boot" aria-valuemin="0" aria-valuemax="3" aria-valuenow="1" aria-valuetext="Learning"><span class="strip__fill"></span></div><span class="strip__name">Spring Boot</span><span class="strip__lvl">Learning</span></li>
+      </ul>
+    </div>
+    <div class="desk__group">
+      <h3 class="label">Data</h3>
+      <ul class="strips">
+        <li class="strip" style="--i:0;--lvl:68%"><div class="strip__track" role="meter" aria-label="MongoDB" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">MongoDB</span><span class="strip__lvl">Intermediate</span></li>
+        <li class="strip" style="--i:1;--lvl:45%"><div class="strip__track" role="meter" aria-label="PostgreSQL" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2" aria-valuetext="Beginner–Intermediate"><span class="strip__fill"></span></div><span class="strip__name">PostgreSQL</span><span class="strip__lvl">Beginner–<wbr>Intermediate</span></li>
+        <li class="strip" style="--i:2;--lvl:45%"><div class="strip__track" role="meter" aria-label="Redis" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2" aria-valuetext="Beginner–Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Redis</span><span class="strip__lvl">Beginner–<wbr>Intermediate</span></li>
+      </ul>
+    </div>
+    <div class="desk__group">
+      <h3 class="label">Tools &amp; CS</h3>
+      <ul class="strips">
+        <li class="strip" style="--i:0;--lvl:45%"><div class="strip__track" role="meter" aria-label="Docker" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2" aria-valuetext="Beginner–Intermediate"><span class="strip__fill"></span></div><span class="strip__name">Docker</span><span class="strip__lvl">Beginner–<wbr>Intermediate</span></li>
+        <li class="strip" style="--i:1;--lvl:68%"><div class="strip__track" role="meter" aria-label="DSA" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3" aria-valuetext="Intermediate"><span class="strip__fill"></span></div><span class="strip__name">DSA</span><span class="strip__lvl">Intermediate</span></li>
+      </ul>
+      <ul class="tags tags--tight">
+        <li class="tag">Git</li><li class="tag">GitHub</li><li class="tag">Swagger / OpenAPI</li>
+      </ul>
+    </div>
+  </div>
+  <p class="legend">LEVELS: LEARNING · BEGINNER–INTERMEDIATE · INTERMEDIATE — self-assessed</p>
+
+  <div class="skill-cols" data-reveal="rows">
+    <div>
+      <h3 class="label">// ON THE DESK NOW</h3>
+      <ul class="tags">
+        <li class="tag">Java</li><li class="tag">Spring Boot</li><li class="tag">Spring Security</li><li class="tag">REST API development</li><li class="tag">SQL &amp; DBMS</li><li class="tag">Data Structures &amp; Algorithms</li><li class="tag">System Design</li><li class="tag">Backend architecture</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="label">// NEXT UP</h3>
+      <ul class="tags">
+        <li class="tag">Microservices</li><li class="tag">Advanced Spring Boot</li><li class="tag">Spring Cloud</li><li class="tag">Kafka</li><li class="tag">AWS / Cloud</li><li class="tag">System Design (in depth)</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="label">// ALSO</h3>
+      <ul class="tags">
+        <li class="tag">Web application development</li><li class="tag">REST APIs</li><li class="tag">Database design fundamentals</li><li class="tag">Problem-solving</li><li class="tag">Basic UI development</li><li class="tag">Team collaboration</li><li class="tag">Adaptability</li><li class="tag">Communication</li><li class="tag">Analytical thinking</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="goal" data-reveal="up"><strong>Goal: design, build and maintain scalable, production-level backend systems.</strong></p>
+</section>
+
+<!-- ============ EXPERIENCE & EDUCATION ============ -->
+<section id="experience" class="section timeline">
+  <div class="sec-head">
+    <h2 class="h-xl h-xl--md glow-head" aria-label="Work / Study Timeline" data-split data-reveal="smear" data-threshold=".4">WORK / STUDY <span class="glow-word">TIMELINE</span></h2>
+    <p class="label" data-reveal="up">// EXPERIENCE &amp; EDUCATION</p>
+  </div>
+
+  <div class="table-wrap">
+  <table class="tl">
+    <caption class="sr-only">Experience, education and certificates</caption>
+    <thead>
+      <tr>
+        <th scope="col" class="label">Period</th>
+        <th scope="col" class="label">Organisation</th>
+        <th scope="col" class="label">Role / Programme</th>
+        <th scope="col" class="label">Location</th>
+        <th scope="col" class="label">Status</th>
+      </tr>
+    </thead>
+    <tbody data-reveal="rows">
+      <tr>
+        <td data-label="Period" class="tl__period">Present</td>
+        <td data-label="Organisation">Tata Consultancy Services</td>
+        <td data-label="Role / Programme">Digital Engineer · Full-time</td>
+        <td data-label="Location">Bengaluru, IN</td>
+        <td data-label="Status"><span class="pill pill--accent pill--sm">Current</span></td>
+      </tr>
+      <tr id="education">
+        <td data-label="Period" class="tl__period">2022 — 2026</td>
+        <td data-label="Organisation">GIET University</td>
+        <td data-label="Role / Programme">B.Tech · Computer Science &amp; Engineering</td>
+        <td data-label="Location">Odisha, IN</td>
+        <td data-label="Status"><span class="pill pill--ghost pill--sm">Completed</span></td>
+      </tr>
+      <tr>
+        <td data-label="Period" class="tl__period">Course</td>
+        <td data-label="Organisation">Apna College</td>
+        <td data-label="Role / Programme">Web Development</td>
+        <td data-label="Location">Online</td>
+        <td data-label="Status"><span class="pill pill--ghost pill--sm">Certified</span></td>
+      </tr>
+      <tr>
+        <td data-label="Period" class="tl__period">Course</td>
+        <td data-label="Organisation">Apna College</td>
+        <td data-label="Role / Programme">Data Structures &amp; Algorithms</td>
+        <td data-label="Location">Online</td>
+        <td data-label="Status"><span class="pill pill--ghost pill--sm">Certified</span></td>
+      </tr>
+      <tr>
+        <td data-label="Period" class="tl__period">Course</td>
+        <td data-label="Organisation">NPTEL</td>
+        <td data-label="Role / Programme">Python Programming</td>
+        <td data-label="Location">Online</td>
+        <td data-label="Status"><span class="pill pill--ghost pill--sm">Certified</span></td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="foot-row">
+    <p>* Core coursework: DSA · OOP · DBMS · Operating Systems · Computer Networks · Software Engineering · Web Development</p>
+    <p>DOCUMENT // PORTFOLIO V1.0 // G. SAHOO</p>
+  </div>
+</section>
+
+<!-- ============ FEATURED ============ -->
+<section id="featured" class="section featured">
+  <div class="featured__meta label" data-reveal="up">
+    <span>Featured Project &amp; Live Simulation</span>
+    <span>NODE.JS · EXPRESS · REDIS // INDIVIDUAL PROJECT</span>
+  </div>
+
+  <h2 class="feat-title" aria-label="Rate Limiter" data-split data-reveal="blur"><span class="feat__line" style="--base:0ms;--step:40ms">RATE</span><span class="feat__line" style="--base:300ms;--step:60ms">LIMITER</span></h2>
+
+  <div class="sim-wrap" data-reveal="up">
+    <div class="sim">
+      <canvas class="sim__canvas" aria-label="Animated token-bucket rate limiter simulation"></canvas>
+      <button class="sim__play" type="button" aria-label="Play simulation" aria-pressed="false">
+        <svg class="sim__icon-play" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M20 10 L54 32 L20 54 Z" fill="#fff"/></svg>
+        <svg class="sim__icon-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1" fill="#fff"/><rect x="14" y="4" width="5" height="16" rx="1" fill="#fff"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="featured__caption" data-reveal="up">
+    <p class="featured__cta">Run the token-bucket simulation</p>
+    <p class="featured__note">Illustrative demo — not production metrics</p>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section projects">
+  <div class="projects__inner">
+    <div class="sec-head" data-reveal="up">
+      <h2 class="h-xl">PROJECTS</h2>
+      <p class="label">// SELECTED WORK</p>
+    </div>
+
+    <div class="proj-head label" aria-hidden="true">
+      <span>#</span><span>Project</span><span class="col-stack">Stack</span><span>Type</span><span class="col-focus">Focus</span>
+    </div>
+
+    <ul class="proj-list" data-reveal="rows">
+      <li class="proj">
+        <button class="proj-row" type="button" aria-expanded="false" aria-controls="p1-panel">
+          <span class="proj-num">01</span>
+          <span class="proj-name"><svg class="tri" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 0.5 L9 5 L2 9.5 Z" fill="currentColor"/></svg>API Rate Limiting System</span>
+          <span class="col-stack">Node.js · Express · Redis · Docker</span>
+          <span class="proj-type">Backend</span>
+          <span class="col-focus">Throttling</span>
+        </button>
+        <div class="proj-panel" id="p1-panel" hidden>
+          <div class="proj-panel__inner"><div class="proj-panel__grid">
+            <div><h3 class="label">Problem</h3><p>Prevents API abuse, excessive requests and server overload by throttling how many requests a client can make in a time window.</p></div>
+            <div><h3 class="label">Approach / challenge</h3><p>Implementing rate-limiting algorithms, Redis-based request tracking and time-window management.</p></div>
+            <div>
+              <h3 class="label">Stack &amp; links</h3>
+              <p class="proj-meta">Stack: Node.js · Express · Redis · Docker<br>Focus: Throttling</p>
+              <ul class="tags"><li class="tag">Node.js</li><li class="tag">Express.js</li><li class="tag">Redis</li><li class="tag">Docker</li><li class="tag">Git / CI/CD</li></ul>
+              <div class="proj-links"><a class="pill pill--light" data-link="project1-repo">GitHub</a><a class="pill pill--accent" data-link="project1-demo">Live demo</a></div>
+            </div>
+          </div></div>
+        </div>
+      </li>
+
+      <li class="proj">
+        <button class="proj-row" type="button" aria-expanded="false" aria-controls="p2-panel">
+          <span class="proj-num">02</span>
+          <span class="proj-name"><svg class="tri" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 0.5 L9 5 L2 9.5 Z" fill="currentColor"/></svg>API Monitoring System</span>
+          <span class="col-stack">Node.js · Express · MongoDB / PostgreSQL</span>
+          <span class="proj-type">Backend</span>
+          <span class="col-focus">Health checks</span>
+        </button>
+        <div class="proj-panel" id="p2-panel" hidden>
+          <div class="proj-panel__inner"><div class="proj-panel__grid">
+            <div><h3 class="label">Problem</h3><p>Spots unavailable or unhealthy APIs early through automated, periodic health checks.</p></div>
+            <div><h3 class="label">Approach / challenge</h3><p>Scheduling health checks, tracking service availability and handling database-related issues.</p></div>
+            <div>
+              <h3 class="label">Stack &amp; links</h3>
+              <p class="proj-meta">Stack: Node.js · Express · MongoDB / PostgreSQL<br>Focus: Health checks</p>
+              <ul class="tags"><li class="tag">Node.js</li><li class="tag">Express.js</li><li class="tag">MongoDB / PostgreSQL</li><li class="tag">Docker Compose</li><li class="tag">RabbitMQ (planned)</li></ul>
+              <div class="proj-links"><a class="pill pill--light" data-link="project2-repo">GitHub</a><a class="pill pill--accent" data-link="project2-demo">Live demo</a></div>
+            </div>
+          </div></div>
+        </div>
+      </li>
+
+      <li class="proj">
+        <button class="proj-row" type="button" aria-expanded="false" aria-controls="p3-panel">
+          <span class="proj-num">03</span>
+          <span class="proj-name"><svg class="tri" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 0.5 L9 5 L2 9.5 Z" fill="currentColor"/></svg>URL Shortener</span>
+          <span class="col-stack">React · Node.js · Express · MongoDB</span>
+          <span class="proj-type">Full-stack</span>
+          <span class="col-focus">Links + analytics</span>
+        </button>
+        <div class="proj-panel" id="p3-panel" hidden>
+          <div class="proj-panel__inner"><div class="proj-panel__grid">
+            <div><h3 class="label">Problem</h3><p>Turns long URLs into short, shareable links and tracks click activity.</p></div>
+            <div><h3 class="label">Approach / challenge</h3><p>Generating unique short codes with Nanoid, counting clicks, and handling link availability and expiry.</p></div>
+            <div>
+              <h3 class="label">Stack &amp; links</h3>
+              <p class="proj-meta">Stack: React · Node.js · Express · MongoDB<br>Focus: Links + analytics</p>
+              <ul class="tags"><li class="tag">MongoDB</li><li class="tag">Express.js</li><li class="tag">React.js</li><li class="tag">Node.js</li><li class="tag">Nanoid</li></ul>
+              <div class="proj-links"><a class="pill pill--light" data-link="project3-repo">GitHub</a><a class="pill pill--accent" data-link="project3-demo">Live demo</a></div>
+            </div>
+          </div></div>
+        </div>
+      </li>
+
+      <li class="proj proj--dim">
+        <button class="proj-row" type="button" aria-expanded="false" aria-controls="p4-panel">
+          <span class="proj-num">04</span>
+          <span class="proj-name"><svg class="tri" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 0.5 L9 5 L2 9.5 Z" fill="currentColor"/></svg>Personal Task Manager</span>
+          <span class="col-stack">MERN</span>
+          <span class="proj-type">Full-stack</span>
+          <span class="col-focus">Productivity</span>
+        </button>
+        <div class="proj-panel" id="p4-panel" hidden>
+          <div class="proj-panel__inner"><div class="proj-panel__grid">
+            <div><h3 class="label">Problem</h3><p>A web application for organising and managing personal tasks.</p></div>
+            <div><h3 class="label">Approach / challenge</h3><p>Built on the MERN stack. Full write-up coming soon.</p></div>
+            <div>
+              <h3 class="label">Stack &amp; links</h3>
+              <p class="proj-meta">Stack: MERN<br>Focus: Productivity</p>
+              <ul class="tags"><li class="tag">MongoDB</li><li class="tag">Express.js</li><li class="tag">React.js</li><li class="tag">Node.js</li></ul>
+              <div class="proj-links"><a class="pill pill--light" data-link="project4-repo">GitHub</a><a class="pill pill--accent" data-link="project4-demo">Live demo</a></div>
+            </div>
+          </div></div>
+        </div>
+      </li>
+
+      <li class="proj proj--dim">
+        <button class="proj-row" type="button" aria-expanded="false" aria-controls="p5-panel">
+          <span class="proj-num">05</span>
+          <span class="proj-name"><svg class="tri" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M2 0.5 L9 5 L2 9.5 Z" fill="currentColor"/></svg>E-commerce Website</span>
+          <span class="col-stack">Full-stack web</span>
+          <span class="proj-type">Full-stack</span>
+          <span class="col-focus">Commerce</span>
+        </button>
+        <div class="proj-panel" id="p5-panel" hidden>
+          <div class="proj-panel__inner"><div class="proj-panel__grid">
+            <div><h3 class="label">Problem</h3><p>A full-stack e-commerce web application, built during the web development journey.</p></div>
+            <div><h3 class="label">Approach / challenge</h3><p>Feature details and write-up coming soon.</p></div>
+            <div>
+              <h3 class="label">Stack &amp; links</h3>
+              <p class="proj-meta">Stack: Full-stack web<br>Focus: Commerce</p>
+              <ul class="tags"><li class="tag">Full-stack web</li></ul>
+              <div class="proj-links"><a class="pill pill--light" data-link="project5-repo">GitHub</a><a class="pill pill--accent" data-link="project5-demo">Live demo</a></div>
+            </div>
+          </div></div>
+        </div>
+      </li>
+      </ul>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="section achievements">
+  <div class="sec-head" data-reveal="up">
+    <h2 class="h-xl">MILE<span class="w-thin">STONES</span></h2>
+    <p class="label">// ACHIEVEMENTS</p>
+  </div>
+  <div class="ach">
+    <article class="ach__col">
+      <p class="fig" data-split data-reveal="blur">2×</p>
+      <h3 class="label">Smart India Hackathon</h3>
+      <p>Selected at the internal (college) level of Smart India Hackathon, twice.</p>
+    </article>
+    <article class="ach__col">
+      <p class="fig" data-split data-reveal="blur">5th</p>
+      <h3 class="label">Learnathon Hackathon</h3>
+      <p>Secured 5th position in the college-level Learnathon Hackathon.</p>
+    </article>
+    <article class="ach__col">
+      <p class="fig" data-split data-reveal="blur">TCS</p>
+      <h3 class="label">TCS Digital</h3>
+      <p>Selected for the Digital Engineer role at Tata Consultancy Services.</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ CONTACT + FOOTER ============ -->
+<section id="contact" class="contact on-dark" aria-label="Contact">
+  <div class="contact__stage">
+    <div class="contact__media"><img class="contact__bg" src="assets/img/contact.webp" width="1679" height="937" alt="" loading="lazy"></div>
+    <div class="contact__content">
+      <p class="label">// CONTACT</p>
+      <h2 class="display contact__title" id="contact-title" aria-label="Let's talk" data-split data-reveal="smear"><span class="w-bold">Let's</span><span class="w-thin">talk</span></h2>
+      <p class="contact__note">Based in Bengaluru, India — open to backend and full-stack conversations.</p>
+      <ul class="clinks">
+        <li><span class="label">Email</span><a class="clink" data-link="email"><span class="lnk__text">Send an email</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><span class="label">LinkedIn</span><a class="clink" data-link="linkedin"><span class="lnk__text">LinkedIn profile</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><span class="label">GitHub</span><a class="clink" data-link="github"><span class="lnk__text">GitHub profile</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><span class="label">Résumé (PDF)</span><a class="clink" data-link="resume"><span class="lnk__text">Download résumé</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <button class="pill pill--light" type="button" id="open-message">Write a message</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>© 2026 Gyanendra Sahoo</span>
+    <span>Hand-built with HTML, CSS &amp; JavaScript</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <dialog id="message-dialog" class="msg-dialog" aria-labelledby="msg-title">
+    <header class="msg-dialog__head">
+      <h3 id="msg-title">Send a message</h3>
+      <button class="msg-close" type="button" aria-label="Close">×</button>
+    </header>
+    <form id="contact-form" novalidate>
+    <div class="field">
+      <label class="label" for="f-name">Name</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+      <p class="field__err" id="err-name" hidden></p>
+    </div>
+    <div class="field">
+      <label class="label" for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="err-email">
+      <p class="field__err" id="err-email" hidden></p>
+    </div>
+    <div class="field">
+      <label class="label" for="f-subject">Subject</label>
+      <input id="f-subject" name="subject" type="text" aria-describedby="err-subject">
+      <p class="field__err" id="err-subject" hidden></p>
+    </div>
+    <div class="field">
+      <label class="label" for="f-message">Message</label>
+      <textarea id="f-message" name="message" rows="5" required aria-describedby="err-message"></textarea>
+      <p class="field__err" id="err-message" hidden></p>
+    </div>
+    <div class="form-actions">
+      <button class="pill pill--light" type="submit">Send message</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+  </dialog>
+</section>
+
+<script defer src="js/config.js"></script>
+<script defer src="js/sim.js"></script>
+<script defer src="js/water.js"></script>
+<script defer src="js/main.js"></script>
+</body>
 </html>
