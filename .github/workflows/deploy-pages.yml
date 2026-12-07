@@ -1,4 +1,4 @@
-# Publishes the site to GitHub Pages on every push to `main`.
+# Builds the React site with Vite and publishes dist/ to GitHub Pages on every push to `main`.
 # One-time setup: repository Settings → Pages → Build and deployment → Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 
@@ -26,11 +26,16 @@ jobs:
       - name: Check out
         uses: actions/checkout@v4
 
-      # Only the public site is published; docs/ stays in the repo.
-      - name: Collect site files
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install and build
         run: |
-          mkdir _site
-          cp -r index.html css js assets .nojekyll _site/
+          npm ci
+          npm run build
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -38,7 +43,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: dist
 
       - name: Deploy
         id: deployment

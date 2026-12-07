@@ -1,6 +1,6 @@
 /* Site configuration — fill these in. Anything left null renders as a
    disabled "To be added" state instead of a dead link. */
-window.SITE_CONFIG = {
+export const SITE_CONFIG = {
   email: null,            // e.g. "you@example.com"
   linkedin: null,         // full URL, e.g. "https://www.linkedin.com/in/your-handle"
   github: "https://github.com/gyanendra-sahoo",

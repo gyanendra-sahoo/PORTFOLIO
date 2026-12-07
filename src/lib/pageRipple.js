@@ -1,10 +1,10 @@
+/* Converted from js/water.js — logic unchanged. */
 /* Liquid lens distortion + RGB split on the two photos only.
    window.PageRipple.mount() -> { destroy() } | null
    A coarse CPU displacement field (viewport space, spring + wobble, pointer-velocity splats)
    is uploaded as a LINEAR texture and read by a shader on sibling canvases that mirror
    .hero__img and .contact__bg. Text and the page background are never touched. */
-(function () {
-  'use strict';
+
 
   /* ---- Tunables ---------------------------------------------------------------- */
   var RADIUS   = 380;   // CSS px, reach of the pointer splat (~10 cm). Gaussian sigma = RADIUS / 2.5
@@ -389,5 +389,4 @@
     };
   }
 
-  window.PageRipple = { mount: mount };
-})();
+export const PageRipple = { mount };

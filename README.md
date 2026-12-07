@@ -2,25 +2,43 @@
 
 Personal portfolio of Gyanendra Sahoo, Software Engineer (Java Backend / Full-Stack).
 
-Built with plain HTML, CSS and vanilla JavaScript. No framework, no build step.
+Built with React and Vite. The page markup, styles and behaviour were converted from the original
+HTML / CSS / JavaScript site, and the layout is kept identical.
 
 ## Run locally
 
 ```bash
-python -m http.server 8080
+npm install
+npm run dev
 ```
 
-Open <http://localhost:8080>.
+Open the URL Vite prints (usually <http://localhost:5173>).
+
+## Build
+
+```bash
+npm run build      # outputs to dist/
+npm run preview    # serve the built site locally
+```
 
 ## Structure
 
 ```
-index.html      Page content
-css/            Styles
-js/             Site logic and configuration (js/config.js holds contact links)
-assets/img/     Images
+index.html              Vite entry (head, fonts, theme-before-paint script)
+src/main.jsx            React entry
+src/App.jsx             Page layout, header/menu/scroll behaviour
+src/components/         One component per section (Hero, Sections, Featured, Projects, Contact, Chrome, shared)
+src/lib/                Hooks (clock, reveals, theme), links, rate-limiter simulation, photo distortion
+src/config.js           Contact links and project links (fill these in)
+src/styles/styles.css   Stylesheet (unchanged from the original site)
+public/assets/img/      Images
 ```
+
+## Configuration
+
+Edit `src/config.js`. Anything left `null` renders as a disabled "Link to be added" state instead of a dead link.
 
 ## Deployment
 
-Deployed with GitHub Pages through the workflow in `.github/workflows/deploy-pages.yml`. Every push to `main` publishes the site.
+Deployed with GitHub Pages through `.github/workflows/deploy-pages.yml`. Every push to `main` runs
+`npm ci && npm run build` and publishes `dist/`.

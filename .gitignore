@@ -15,3 +15,5 @@ _site/
 # Never commit secrets
 .env
 .env.*
+node_modules/
+dist/

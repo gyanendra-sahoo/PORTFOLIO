@@ -1,8 +1,8 @@
+/* Converted from js/sim.js — logic unchanged. */
 /* RateLimiterSim — animated token-bucket rate limiter on a canvas.
  * window.RateLimiterSim.mount(canvas, options?) -> { play, pause, toggle, isPlaying, refreshColors, destroy }
  * Self-contained, no dependencies. Logical space is 1000 x 1000 units. */
-(function () {
-  'use strict';
+
 
   var FALLBACK = {
     bg: '#0b0d12', fg: '#f5f6f8', muted: '#8b909c', line: 'rgba(255,255,255,.12)',
@@ -319,5 +319,4 @@
     return { play: f, pause: f, toggle: function () { return false; }, isPlaying: function () { return false; }, refreshColors: f, destroy: f };
   }
 
-  window.RateLimiterSim = { mount: mount };
-})();
+export const RateLimiterSim = { mount };
